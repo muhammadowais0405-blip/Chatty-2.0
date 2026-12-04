@@ -1,0 +1,78 @@
+.intro {
+  margin: -8px 0 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+.create {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+.createTitle {
+  font-size: 13px;
+  font-weight: 600;
+}
+.createRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.swatch,
+.swatchSm {
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+}
+.swatch {
+  width: 20px;
+  height: 20px;
+}
+.swatchSm {
+  width: 15px;
+  height: 15px;
+}
+.swatchOn {
+  border: 2px solid var(--text-primary);
+}
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.empty {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+.name {
+  flex: 1;
+  padding: 4px 6px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-align: left;
+}
+.name:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}

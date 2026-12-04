@@ -1,0 +1,73 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px 8px calc(6px + var(--depth, 0) * 16px);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 14px;
+  cursor: default;
+  transition: background 0.1s, color 0.1s;
+}
+.row:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+.selected,
+.selected:hover {
+  background: var(--nav-selected-bg);
+  color: var(--text-primary);
+}
+.over {
+  background: var(--bg-hover);
+  outline: 2px dashed var(--accent);
+  outline-offset: -2px;
+}
+.dragging {
+  opacity: 0.4;
+}
+.chevron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+.hidden {
+  visibility: hidden;
+}
+.name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.count {
+  flex-shrink: 0;
+  min-width: 22px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+.selected .count {
+  background: var(--nav-badge-bg);
+  color: #fff;
+}
+.rename {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 7px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-xs);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-size: 13px;
+  outline: none;
+  user-select: text;
+}

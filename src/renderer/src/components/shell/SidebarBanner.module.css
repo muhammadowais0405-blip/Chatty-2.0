@@ -1,0 +1,28 @@
+.banner {
+  position: relative;
+  flex-shrink: 0;
+  height: 84px;
+  overflow: hidden;
+}
+.wave {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.content {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sparkle {
+  color: #cdbcff;
+}
+.text {
+  color: #e4dcff;
+  font-size: 13px;
+  line-height: 1.3;
+}

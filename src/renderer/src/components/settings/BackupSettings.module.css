@@ -1,0 +1,96 @@
+.tabs {
+  display: flex;
+  gap: 2px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.tab {
+  padding: 9px 16px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+.tab:hover {
+  color: var(--text-primary);
+}
+.tabOn {
+  border-bottom-color: var(--accent);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.radios {
+  display: flex;
+  gap: 18px;
+}
+.radio,
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.folderList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 180px;
+  padding: 10px 12px;
+  overflow-y: auto;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+}
+.muted {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+.resultMeta {
+  margin-top: 4px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.resultPath {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  word-break: break-all;
+  user-select: text;
+}
+.checkBox {
+  padding: 12px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+.checkGood {
+  margin-bottom: 6px;
+  color: var(--success);
+  font-weight: 600;
+}
+.checkLines {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.preview {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}

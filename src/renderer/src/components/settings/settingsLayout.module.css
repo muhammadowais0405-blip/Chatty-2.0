@@ -1,0 +1,52 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 760px;
+}
+.heading {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.loading {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+.blockTitle {
+  font-size: 14px;
+  font-weight: 500;
+}
+.blockHint {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pathText {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 8px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  user-select: text;
+}

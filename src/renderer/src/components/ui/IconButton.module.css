@@ -1,0 +1,30 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  transition: background 0.12s, color 0.12s;
+  -webkit-app-region: no-drag;
+}
+.md {
+  width: 32px;
+  height: 32px;
+}
+.sm {
+  width: 26px;
+  height: 26px;
+}
+.iconButton:hover:not(:disabled) {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+.iconButton:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.active {
+  color: var(--accent);
+}

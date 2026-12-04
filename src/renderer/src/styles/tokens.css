@@ -1,0 +1,75 @@
+/* Design tokens. Every colour, radius and size used by the UI lives here.
+ * Values were sampled from the Chatty mockups. A light theme later only needs
+ * a second block under :root[data-theme='light']; components never hard-code colours. */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-app: #13121b; /* viewer / main content */
+  --bg-primary: #161221; /* top bar */
+  --bg-sidebar: #161323;
+  --bg-secondary: #181624; /* list column, panels */
+  --bg-tertiary: #21212d; /* inputs, chips */
+  --bg-card: #1e1c2a; /* cards, bubbles */
+  --bg-hover: #2a2538;
+  --bg-selected: rgba(139, 92, 246, 0.13);
+  --bg-overlay: rgba(6, 5, 12, 0.66);
+
+  /* Borders */
+  --border-subtle: #262131;
+  --border-strong: #342d47;
+
+  /* Text */
+  --text-primary: #f1eff7;
+  --text-secondary: #b4b0c8;
+  --text-muted: #7b7791;
+
+  /* Accent */
+  --accent: #8b5cf6;
+  --accent-hover: #9d70f7;
+  --accent-text: #f7f3ff;
+  --accent-dim: rgba(139, 92, 246, 0.16);
+  --accent-gradient: linear-gradient(135deg, #7b4bdc 0%, #6a3fc2 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #8657e8 0%, #7448d0 100%);
+  --nav-selected-bg: #352551;
+  --nav-badge-bg: #55329b;
+  --card-selected-bg: #352158;
+  --focus-ring: #a98bff;
+
+  /* Semantic */
+  --danger: #e5484d;
+  --danger-hover: #f2555a;
+  --danger-dim: rgba(229, 72, 77, 0.14);
+  --success: #3dd68c;
+  --warning: #f5a524;
+
+  /* Chat bubbles (used by the viewer; redesigned in a later phase) */
+  --bubble-user-bg: #4a3285;
+  --bubble-user-text: #ddd0ff;
+  --bubble-char-bg: #1e1c27;
+  --bubble-char-text: #f1eff7;
+
+  /* Shape */
+  --radius-pill: 999px;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 7px;
+  --radius-xs: 4px;
+
+  /* Elevation */
+  --shadow-menu: 0 10px 32px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 18px 56px rgba(0, 0, 0, 0.55);
+  --shadow-accent: 0 4px 14px rgba(106, 63, 194, 0.35);
+
+  /* Layout */
+  --sidebar-width: 224px;
+  --chatlist-width: 300px;
+  --topbar-height: 44px;
+  --window-controls-width: 146px; /* space kept free for the Windows min/max/close overlay */
+
+  /* Type */
+  --font-sans: 'Inter Variable', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica,
+    Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, 'Courier New', monospace;
+}
